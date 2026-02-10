@@ -1,0 +1,113 @@
+/* THE BATMAN THEME */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #000000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    flex-direction: column; 
+}
+
+.bat-logo {
+    width: 300px;         
+    margin-bottom: 30px;  
+    
+    filter: drop-shadow(0 0 10px #FFD700); 
+    
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.calculator {
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    padding: 25px;
+    border: 3px solid #2c2c2c;
+    box-shadow: 0px 0px 30px rgba(255, 215, 0, 0.15);
+}
+
+.display {
+    width: 100%;
+    height: 70px;
+    font-size: 2.5rem;
+    text-align: right;
+    margin-bottom: 25px;
+    padding: 10px 15px;
+    background-color: #000000;
+    color: #FFD700; 
+    border: 2px solid #333;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 20px;
+    font-size: 1.3rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #2c2c2c;
+    color: #e0e0e0; 
+    font-weight: bold;
+    transition: all 0.2s ease;
+    border: 1px solid #333;
+}
+
+.btn:hover {
+    background-color: #444;
+    color: #FFD700;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.4);
+    transform: translateY(-2px); 
+}
+
+.operator {
+    background-color: #111;
+    color: #FFD700;
+}
+
+.operator:hover {
+    background-color: #FFD700; 
+    color: #000; 
+}
+
+.btn.operator[onclick="deleteLast()"] {
+     font-size: 1rem;
+     background-color: #3d0000; 
+     color: #ff3333;
+}
+
+.btn.operator[onclick="deleteLast()"]:hover {
+     background-color: #ff3333;
+     color: white;
+     box-shadow: 0 0 10px rgba(255, 51, 51, 0.5);
+}
+
+
+.equal-sign {
+    background-color: #FFD700; 
+    color: #000000; 
+    grid-row: span 2;
+    font-size: 2rem;
+}
+
+.equal-sign:hover {
+    background-color: #e6c200;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.8);
+}
+
+.zero {
+    grid-column: span 2;
+}
